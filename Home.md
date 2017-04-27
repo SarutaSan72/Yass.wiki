@@ -7,4 +7,4 @@ Feel free to discover everything you want about Yass
 * [About](wiki/About)
 * [Changelog](wiki/Changelog)
 
-(Working on progress)
+(Work in progress)
