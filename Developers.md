@@ -12,14 +12,24 @@ Please install:
 Open IntelliJ IDEA and change:
 - `File -> Settings`: Path to git.exe
 - `File -> Project Structure`: JDK home path
+- Paths to Launch4J and NSIS in file `build-jar.xml`
 
 ## Getting the Code
 Check out the code from GitHub:
 - Choose `VCS -> Checkout from Version Control -> GitHub`
 - Project web URL is `https://github.com/SarutaSan72/Yass.git`
+- In `Project Structure -> Module -> Sources`, mark these folders:
+-- src = Sources
+-- bin = Excluded
+- In `Tool Window -> Version Control -> Configure Ignored Files`, add these folders to prevent committing them to the repository
+-- bin
+-- release
 
-
-After checking out the project, build the Yass module (src folder). Classes will be compiled to the bin folder. Then you can start the ant tasks jar/exe/installer to create the release files (in the release folder). These two folders (bin and release) should not be committed to the repository; mark them ignored for Git.
+## Building the project
+The Yass module is contained in the `src `folder. Classes will be compiled to the `bin` folder. Then you can start the ant tasks jar/exe/installer to create the release files (in the `release` folder). 
+- Compile the classes with `Build -> Make Project`
+- `Choose View -> Tool Windows -> Ant Build`
+- Create exe/jar/installer 
 
 Good entry points for coding are
 - YassMain.java
@@ -27,9 +37,3 @@ Good entry points for coding are
 - YassProperties.java
 - YassSheet.java
 - YassTable.java
-
-* Run it; at the Welcome dialog, choose `Check out from Version Control -> GitHub`
-* Enter the master password I told you
-
-* Download Yass-master.zip from the project page
-* Unzip Yass-master.zip to e.g. C:\Yass-master
