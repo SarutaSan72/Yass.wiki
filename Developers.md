@@ -37,3 +37,5 @@ Good entry points for coding are
 - YassProperties.java
 - YassSheet.java
 - YassTable.java
+
+You can safely ignore YassPlayer.java, YassSong*.java and other player-related classes.
