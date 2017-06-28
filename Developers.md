@@ -19,11 +19,11 @@ Check out the code from GitHub:
 - Choose `VCS -> Checkout from Version Control -> GitHub`
 - Project web URL is `https://github.com/SarutaSan72/Yass.git`
 - In `Project Structure -> Module -> Sources`, mark these folders:
--- src = Sources
--- bin = Excluded
+ - src = Sources
+ - bin = Excluded
 - In `Tool Window -> Version Control -> Configure Ignored Files`, add these folders to prevent committing them to the repository
--- bin
--- release
+ - bin
+ - release
 
 ## Building the project
 The Yass module is contained in the `src `folder. Classes will be compiled to the `bin` folder. Then you can start the ant tasks jar/exe/installer to create the release files (in the `release` folder). 
